@@ -208,7 +208,7 @@ def count_paragraphs(body: str) -> int:
     return len(paragraphs)
 
 
-def build_PROMPTS(task: str, title: str, body: str) -> str:
+def build_prompt(task: str, title: str, body: str) -> str:
     return SKILLS[task]["prompt"].format(
         title=title,
         body=body,
